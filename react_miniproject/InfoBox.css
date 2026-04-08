@@ -1,0 +1,8 @@
+.infobox{
+    display: flex;
+    justify-content: center;
+    margin-top: 3%;
+}
+.infobox p{
+    text-align: left;
+}
